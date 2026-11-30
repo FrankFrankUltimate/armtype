@@ -1,54 +1,33 @@
-MacType
+ARMtype ( O▽- )
 ========================
-[日本語](./README_ja-JP.md)
 
-Better font rendering for Windows.
+ARM64 now has better font rendering.
 
 Latest build
 ------------------
 
-[Download](https://github.com/snowie2000/mactype/releases/latest)
+I'm not ready !! (/ >△< )/
 
 Official site
 ------------------
 
-MacType official site: 
-
-http://www.mactype.net (An archived version is restored)
+I don't have a website for ARMtype yet.
 
 What's new?
 ------------------
 
-- Win11 compatible
-- CET compatible
-- Updated FreeType
-- Support for color fonts :sunglasses:
-- New installer
-- Lots of bug fixes
-- Updates for multi-monitor support
-- Tray app can intercept explorer in Service Mode now
-- Tweaks for diacritics
-- Updates to EasyHook
-- Lower CPU in Tray Mode
-- Better DirectWrite support thanks to [しらいと](http://silight.hatenablog.jp)
-- Separate DirectWrite parameter adjustment
-- Traditional Chinese localization greatly improved thanks to GT Wang
-- English localization improved
-- Added Korea localization, thanks to 조현희
-- MultiLang system improved
+- ARM64 compatible
 
 Donation
 ------------------
 
-MacType now accepts donations. 
-
-Please visit http://www.mactype.net and keep an eye on the bottom right corner :heart:
-
-Thank you for your support! Your donations will keep the server running, keep me updating, and buy more coffees :coffee:
+Snowie has been neglecting us ARM64 users for way too long; I suggest you not donate to them. 
 
 Known issues
 ---------------
 
+- ARM64 suport is experimental and has in fact been mostly been written with Codex Go.
+- 
 - Please backup your profiles before upgrading!
 
 - Only Chinese simplified/Traditional and English are fully localized, some options may missing in MacType Tuner due to the strings missing in the language file. You can help with translations!
@@ -61,12 +40,6 @@ Known issues
 
 - WPS has a built in defense that **UNLOADS** MacType automatically. The latest version has a workaround [here](https://github.com/snowie2000/mactype/wiki/WPS) thanks to wmjordan.
 
-How to get registry mode back
--------------
-
-It is no longer possible to enable registry mode via the wizard in Windows 10. 
-
-We have a detailed guide on how you can enable the registry mode manually in [wiki](https://github.com/snowie2000/mactype/wiki/Enable-registry-mode-manually), get your screwdrivers ready before you head over to it.
 
 How to build
 -------------
